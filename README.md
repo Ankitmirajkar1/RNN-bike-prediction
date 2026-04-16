@@ -24,6 +24,5 @@ How to run:
 
    This will create `models/rnn_model.h5`.
 
-3. Run Streamlit app:
-
-   streamlit run src/app.py
+3. Predict for new data:
+   python src/predict.py
